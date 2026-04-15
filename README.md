@@ -4,7 +4,7 @@
 🧪 Passionate about Test Automation, Clean Code & Real-world Problem Solving  
 🌱 Currently exploring: REST API Automation | React.js | Node.js  
 💼 Open to freelance projects in QA Consulting & Test Automation Setup  
-📫 Reach me: [[Gmail]](vijaykrishna3301@gmail.com) or [[linkedin]](https://www.linkedin.com/in/vijaykrishna3301/)
+📫 Reach me: [Gmail](mailto:vijaykrishna3301@gmail.com) or [linkedin](https://www.linkedin.com/in/vijaykrishna3301/)
 
 ---
 
